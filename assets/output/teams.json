@@ -1,0 +1,327 @@
+[
+  {
+    "Id": "zliaj13dkq",
+    "Name": "BIG",
+    "LogoUrl": "https://download.dashmap.live/overdrive/Big.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div1-BIG.dds",
+    "Players": [
+      {
+        "AccountId": "b05db0f8-d845-47d2-b0e5-795717038ac6"
+      },
+      {
+        "AccountId": "05477e79-25fd-48c2-84c7-e1621aa46517"
+      }
+    ]
+  },
+  {
+    "Id": "2giwyvadp4d",
+    "Name": "Pacb",
+    "LogoUrl": "https://download.dashmap.live/overdrive/PACB.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div1-PACB.dds",
+    "Players": [
+      {
+        "AccountId": "2d4cba8b-3b77-45af-a635-5e4d6e61cfa2"
+      },
+      {
+        "AccountId": "0c857beb-fd95-4449-a669-21fb310cacae"
+      },
+      {
+        "AccountId": "a9cbdeff-daa3-4bc2-998c-b2838183fb97"
+      },
+      {
+        "AccountId": "5d6b14db-4d41-47a4-93e2-36a3bf229f9b"
+      }
+    ]
+  },
+  {
+    "Id": "rroq85fxgyb",
+    "Name": "Orgless",
+    "LogoUrl": "https://download.dashmap.live/overdrive/Orgless.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div1-Orgless.dds",
+    "Players": [
+      {
+        "AccountId": "f3eb3ce0-0ec3-414a-90ef-d138eb89d87c"
+      },
+      {
+        "AccountId": "76e48117-ef20-4446-85a3-9883cefc7db7"
+      }
+    ]
+  },
+  {
+    "Id": "4058jrha5rv",
+    "Name": "All Gamers",
+    "LogoUrl": "https://download.dashmap.live/overdrive/AG.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div1-AllGamers.dds",
+    "Players": [
+      {
+        "AccountId": "dba55c7e-d5cd-40c0-a5e7-8e793fd295eb"
+      },
+      {
+        "AccountId": "a1051c9f-2c93-42d8-ae72-2677a52cfc5b"
+      },
+      {
+        "AccountId": "bf154307-85ef-4402-915d-415dc57cffc0"
+      },
+      {
+        "AccountId": "d3695f58-d2b7-4542-b91d-2136084960ce"
+      }
+    ]
+  },
+  {
+    "Id": "4ig7tkthps8",
+    "Name": "GenG x Weibo",
+    "LogoUrl": "https://download.dashmap.live/overdrive/GenG_Weibo.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div1-GenG_Weibo.dds",
+    "Players": [
+      {
+        "AccountId": "813a3917-8850-4393-92a0-cc442d9cc4a2"
+      },
+      {
+        "AccountId": "943245e6-cc01-40ec-80f9-77bb2cbb5914"
+      }
+    ]
+  },
+  {
+    "Id": "9cge85y2adn",
+    "Name": "VP x Neon",
+    "LogoUrl": "https://download.dashmap.live/overdrive/Virtus_Pro.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div1-Virtus.Pro.dds",
+    "Players": [
+      {
+        "AccountId": "7fd38b8a-3d48-4eb7-b7fe-b473fe8e6b87"
+      },
+      {
+        "AccountId": "27601571-b864-465d-9a8a-020b79c7cb62"
+      }
+    ]
+  },
+  {
+    "Id": "fmropeefagh",
+    "Name": "FUT",
+    "LogoUrl": "https://download.dashmap.live/overdrive/Fut.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div1-FUT.dds",
+    "Players": [
+      {
+        "AccountId": "ae28ce87-8b6f-4c05-bdec-070fc4881f70"
+      },
+      {
+        "AccountId": "61cf89e9-849a-49be-be26-749ae09bb8cb"
+      }
+    ]
+  },
+  {
+    "Id": "a1zx91m717q",
+    "Name": "Navi",
+    "LogoUrl": "https://download.dashmap.live/overdrive/Navi.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div1-Navi.dds",
+    "Players": [
+      {
+        "AccountId": "fb678553-f730-442a-a035-dfc50f4a5b7b"
+      },
+      {
+        "AccountId": "f8f7c280-8419-472e-9329-6436fe3d04c3"
+      }
+    ]
+  },
+  {
+    "Id": "evzkjb2isq4",
+    "Name": "Team USAK",
+    "LogoUrl": "https://download.dashmap.live/overdrive/Usak.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div1-USAK.dds",
+    "Players": [
+      {
+        "AccountId": "a4156317-9e21-43b5-a4ab-b23707431025"
+      },
+      {
+        "AccountId": "f5788168-5d7d-4552-a30a-42565e1f9019"
+      },
+      {
+        "AccountId": "48e8de52-2473-4a1d-b095-190a79af5085"
+      }
+    ]
+  },
+  {
+    "Id": "glwqi8i1su",
+    "Name": "COOK",
+    "LogoUrl": "https://download.dashmap.live/overdrive/Cook.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div1-COOK.dds",
+    "Players": [
+      {
+        "AccountId": "b981e0b1-2d6a-4470-9b52-c1f6b0b1d0a6"
+      },
+      {
+        "AccountId": "da4642f9-6acf-43fe-88b6-b120ff1308ba"
+      }
+    ]
+  },
+  {
+    "Id": "aog7xiubc1d",
+    "Name": "BS+",
+    "LogoUrl": "https://download.dashmap.live/overdrive/BS+.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div2-BS+.dds",
+    "Players": [
+      {
+        "AccountId": "cf8bba50-68d0-4df2-9d32-c053b74ca438"
+      },
+      {
+        "AccountId": "92f60a76-48e9-49f0-94eb-eed0cba42e41"
+      },
+      {
+        "AccountId": "5670e6f2-b52d-4178-bc29-ce692282a03f"
+      },
+      {
+        "AccountId": "c76f23ac-dc83-45d5-a057-24ed348f49da"
+      }
+    ]
+  },
+  {
+    "Id": "ypx8e7j1hfk",
+    "Name": "Ragnarok",
+    "LogoUrl": "https://download.dashmap.live/overdrive/Ragnarok.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div2-Ragnarok.dds",
+    "Players": [
+      {
+        "AccountId": "ed67f884-7ecf-4fd1-9c8d-59c37e1d5dbb"
+      },
+      {
+        "AccountId": "af22b9e7-9210-4b2d-81ff-2b230ced955b"
+      }
+    ]
+  },
+  {
+    "Id": "de6zkezcnc",
+    "Name": "SHIFT",
+    "LogoUrl": "https://download.dashmap.live/overdrive/Shift.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div2-shift.dds",
+    "Players": [
+      {
+        "AccountId": "c5a3ddc4-ff88-4bfb-9ff1-4f85a82f29c4"
+      },
+      {
+        "AccountId": "396713ba-f977-4ea3-82bc-10f718c9c99e"
+      }
+    ]
+  },
+  {
+    "Id": "o5090el0g9",
+    "Name": "Halcyon",
+    "LogoUrl": "https://download.dashmap.live/overdrive/Halcyon.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div2-Halcyon.dds",
+    "Players": [
+      {
+        "AccountId": "2e34c3cb-9548-4815-aee3-c68518a1fd88"
+      },
+      {
+        "AccountId": "cb72807a-bf51-4fbe-84e3-1e3501432bf5"
+      },
+      {
+        "AccountId": "1145f29e-487a-4c91-986a-aa2bd34e1891"
+      },
+      {
+        "AccountId": "c7818ba0-5e85-408e-a852-f658e8b90eec"
+      }
+    ]
+  },
+  {
+    "Id": "3flh0vyumga",
+    "Name": "EvolupeGG",
+    "LogoUrl": "https://download.dashmap.live/overdrive/Evolupe.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div2-Evolupe.dds",
+    "Players": [
+      {
+        "AccountId": "7dbb1f78-0360-472f-ab09-8037c89e505e"
+      },
+      {
+        "AccountId": "1def9b7f-7da6-412c-9d9b-6f3065e95638"
+      },
+      {
+        "AccountId": "4c2f9131-b4f2-4def-80d3-9eb4602bd476"
+      },
+      {
+        "AccountId": "bd42190b-b3c7-4720-9004-df2ecc1a04c6"
+      }
+    ]
+  },
+  {
+    "Id": "5qn9suoau6u",
+    "Name": "Onyx",
+    "LogoUrl": "https://download.dashmap.live/overdrive/Onyx.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div2-Onyx.dds",
+    "Players": [
+      {
+        "AccountId": "c2b06237-0994-4ec7-881e-52edf3a76f70"
+      },
+      {
+        "AccountId": "09747490-4eeb-410c-aa49-58ee38481760"
+      },
+      {
+        "AccountId": "2fe749fb-cdec-4539-94a6-57960d09d0cb"
+      }
+    ]
+  },
+  {
+    "Id": "t1x7fq9aj2",
+    "Name": "Loading",
+    "LogoUrl": "https://download.dashmap.live/overdrive/Loading.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div2-Loading.dds",
+    "Players": [
+      {
+        "AccountId": "e8b72453-7716-441e-9e72-14817d2e563a"
+      },
+      {
+        "AccountId": "b6eefd98-2151-4de3-8664-0fe989f0f1d1"
+      }
+    ]
+  },
+  {
+    "Id": "qldpz6knp1",
+    "Name": "Piwo",
+    "LogoUrl": "https://download.dashmap.live/overdrive/Piwo.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div2-Piwo.dds",
+    "Players": [
+      {
+        "AccountId": "83cde241-f52b-4a6c-a3f3-ea04b199122c"
+      },
+      {
+        "AccountId": "15da49c1-bd24-4c78-babf-1997119dbd4b"
+      },
+      {
+        "AccountId": "5dda004f-add9-43ad-b9cd-7a90101aa8f2"
+      },
+      {
+        "AccountId": "b073cf49-76f8-4d1b-8de7-4ca0801fe122"
+      }
+    ]
+  },
+  {
+    "Id": "zhm8q449ca",
+    "Name": "Va Bene",
+    "LogoUrl": "https://download.dashmap.live/overdrive/VaBene.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div2-Va_Bene.dds",
+    "Players": [
+      {
+        "AccountId": "089912ce-67fb-49c6-976f-319ace6fdca4"
+      },
+      {
+        "AccountId": "18f49288-fbbf-488c-bb28-083df93f0447"
+      },
+      {
+        "AccountId": "7be1c275-6861-462b-b05b-ad2c9efd003b"
+      }
+    ]
+  },
+  {
+    "Id": "hhwt1wvwss",
+    "Name": "TempoBros",
+    "LogoUrl": "https://download.dashmap.live/overdrive/TempoBros.dds",
+    "Sign2x3Url": "https://download.dashmap.live/overdrive/Div2-Tempo_Bros.dds",
+    "Players": [
+      {
+        "AccountId": "90c4d8bc-fecb-43a2-8a8f-2c73b2e23be6"
+      },
+      {
+        "AccountId": "f213b100-91a9-4d5a-915d-bd1c31b7b36f"
+      }
+    ]
+  }
+]

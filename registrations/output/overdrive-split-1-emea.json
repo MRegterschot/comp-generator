@@ -1,0 +1,930 @@
+[
+  {
+    "teamName": "5358",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "26a5e265-a85e-4f12-88b2-5aa41c71fbe8",
+        "name": "molot_OK",
+        "country": "Russia",
+        "role": "Captain"
+      },
+      {
+        "accountId": "f532aae0-7dd0-4004-8ab8-43c7145c5473",
+        "name": "Danifill",
+        "country": "Russia",
+        "role": "Starter"
+      }
+    ],
+    "seed": 22,
+    "qualified": false
+  },
+  {
+    "teamName": "Ascension",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "13de0cea-99f4-454a-830a-424d1b2ab133",
+        "name": "Kerze.",
+        "country": "Germany",
+        "role": "Captain"
+      },
+      {
+        "accountId": "324205cd-a586-4fce-82a0-37ee112abcdd",
+        "name": "CheriCheriSir",
+        "country": "Poland",
+        "role": "Starter"
+      }
+    ],
+    "seed": 31,
+    "qualified": false
+  },
+  {
+    "teamName": "B2 eSports",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "6fc2c2ca-2b3a-4290-8451-99ebf58d88ab",
+        "name": "Flonko",
+        "country": "Germany",
+        "role": "Starter"
+      },
+      {
+        "accountId": "e9345be4-1f4a-45fc-8032-e9be8a4286d5",
+        "name": "JanTM-",
+        "country": "Netherlands",
+        "role": "Substitute"
+      },
+      {
+        "accountId": "63b5f159-9195-423f-8ae7-f0bba8fea36a",
+        "name": "Mobbi._.",
+        "country": "Germany",
+        "role": "Captain"
+      },
+      {
+        "accountId": "b6aad18e-d1d7-4831-8e8a-a3344a68c8e3",
+        "name": "s0nity",
+        "country": "Germany",
+        "role": "Substitute"
+      }
+    ],
+    "seed": 1,
+    "qualified": false
+  },
+  {
+    "teamName": "B2 Flutlichtblau",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "e8d7efcd-7be0-419a-a543-e70c262a9e58",
+        "name": "DrTilt.",
+        "country": "Germany",
+        "role": "Captain"
+      },
+      {
+        "accountId": "ed0e5a9f-e9a0-4e3d-af90-10cfcda5ff44",
+        "name": "EXistenzminimum",
+        "country": "Germany",
+        "role": "Starter"
+      },
+      {
+        "accountId": "8b6277ee-4173-4678-b61a-153ef8b34dc0",
+        "name": "ExoTM.",
+        "country": "Germany",
+        "role": "Substitute"
+      }
+    ],
+    "seed": 23,
+    "qualified": false
+  },
+  {
+    "teamName": "B2's Future",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "301b6b68-f694-49dc-88c3-80fcc2cfc0c1",
+        "name": "Jan_08.",
+        "country": "Germany",
+        "role": "Captain"
+      },
+      {
+        "accountId": "32671f34-92f4-4646-ab95-5dff579c772f",
+        "name": "Nismo_aeWinter",
+        "country": "Germany",
+        "role": "Starter"
+      }
+    ],
+    "seed": 28,
+    "qualified": false
+  },
+  {
+    "teamName": "Brothers",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "2826edba-c6f2-4afb-8b29-e1e204ae81fb",
+        "name": "bestie77",
+        "country": "Czechia",
+        "role": "Starter"
+      },
+      {
+        "accountId": "aca96daf-0fda-4496-9887-22e616d8a481",
+        "name": "Hyll-TM",
+        "country": "Czechia",
+        "role": "Captain"
+      }
+    ],
+    "qualified": true,
+    "seed": 0
+  },
+  {
+    "teamName": "Campagna T-Rex",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "0049eeeb-cb56-4302-bac5-53d207737d75",
+        "name": "Nosshy",
+        "country": "Norway",
+        "role": "Captain"
+      },
+      {
+        "accountId": "ede77ceb-bb9d-49cd-9669-fbd70f84b9a3",
+        "name": "Ieupad1",
+        "country": "United Kingdom",
+        "role": "Starter"
+      }
+    ],
+    "seed": 18,
+    "qualified": false
+  },
+  {
+    "teamName": "Comfy",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "3a6b19ad-f512-4564-812f-9d92593752ae",
+        "name": "Xetins",
+        "country": "France",
+        "role": "Captain"
+      },
+      {
+        "accountId": "f6a8d496-779c-4237-9602-ef297e0b20d7",
+        "name": "Javzo",
+        "country": "Netherlands",
+        "role": "Starter"
+      }
+    ],
+    "qualified": true,
+    "seed": 0
+  },
+  {
+    "teamName": "Croquettes",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "c2930b84-3328-42a8-be40-c646d40db972",
+        "name": "ento-",
+        "country": "Croatia",
+        "role": "Substitute"
+      },
+      {
+        "accountId": "ea0ab2f1-d030-4330-97cd-87dfc660b51f",
+        "name": "kukhumudwa",
+        "country": "Croatia",
+        "role": "Starter"
+      },
+      {
+        "accountId": "8cc82028-93b3-48a2-8621-3f4d94bae821",
+        "name": "S.o.u.p.",
+        "country": "Croatia",
+        "role": "Captain"
+      }
+    ],
+    "seed": 4,
+    "qualified": false
+  },
+  {
+    "teamName": "Danish Duo",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "47b61f8c-e819-4dde-8b59-f788646bac7a",
+        "name": "skumf1dus3n",
+        "country": "Denmark",
+        "role": "Starter"
+      },
+      {
+        "accountId": "48955af6-f238-43ec-a653-5ba573956216",
+        "name": "HyggeBis",
+        "country": "Denmark",
+        "role": "Captain"
+      },
+      {
+        "accountId": "93f02308-2b75-406f-87b7-57b2ebf8598e",
+        "name": "Dunste",
+        "country": "Denmark",
+        "role": "Substitute"
+      }
+    ],
+    "seed": 6,
+    "qualified": false
+  },
+  {
+    "teamName": "DBRUG RACING",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "45bcd4c6-7261-4dbb-b83f-ff8292083d02",
+        "name": "Flueffel.",
+        "country": "Germany",
+        "role": "Substitute"
+      },
+      {
+        "accountId": "d79caa57-232d-4a7b-9f24-cd98eccf42fe",
+        "name": "TaMaR...",
+        "country": "Israel",
+        "role": "Captain"
+      },
+      {
+        "accountId": "73faa11a-a6ae-4e88-83f4-c04730f085ab",
+        "name": "onzi.",
+        "country": "Finland",
+        "role": "Starter"
+      }
+    ],
+    "seed": 34,
+    "qualified": false
+  },
+  {
+    "teamName": "Different Poles",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "d85fd2cc-bf6a-44a7-88cc-9d8695b82b88",
+        "name": "J4K_TM",
+        "country": "Italy",
+        "role": "Captain"
+      },
+      {
+        "accountId": "027623cc-7d91-4837-ae9d-06d2f2b8f721",
+        "name": "Bobo247_",
+        "country": "Italy",
+        "role": "Starter"
+      }
+    ],
+    "qualified": true,
+    "seed": 0
+  },
+  {
+    "teamName": "DRX Racing",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "95db188e-3e2e-41dc-b82d-907d396b59df",
+        "name": "jf961",
+        "country": "Germany",
+        "role": "Starter"
+      },
+      {
+        "accountId": "398a400b-61e8-4ffe-8f66-e7e8a185dcea",
+        "name": "DRX-Invisible",
+        "country": "Germany",
+        "role": "Captain"
+      }
+    ],
+    "seed": 25,
+    "qualified": false
+  },
+  {
+    "teamName": "Eclipse",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "c4fbf428-88f6-4296-909c-73382cab6bac",
+        "name": "Romain.TM",
+        "country": "Belgium",
+        "role": "Starter"
+      },
+      {
+        "accountId": "a32d5217-1aa1-4302-a6f9-d288c5c4c63a",
+        "name": "Jingatak",
+        "country": "France",
+        "role": "Captain"
+      },
+      {
+        "accountId": "4be4ce76-7d14-4919-b7ba-9db6641f4656",
+        "name": "Tseko_.",
+        "country": "France",
+        "role": "Substitute"
+      }
+    ],
+    "seed": 2,
+    "qualified": false
+  },
+  {
+    "teamName": "EKMEK",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "d42308d3-e3ad-4252-9284-c8bda7907b53",
+        "name": "Goldennugg3t",
+        "country": "Germany",
+        "role": "Captain"
+      },
+      {
+        "accountId": "e07e9ea9-daa5-4496-9908-9680e35da02b",
+        "name": "BirdieTM",
+        "country": "Türkiye",
+        "role": "Starter"
+      }
+    ],
+    "seed": 9,
+    "qualified": false
+  },
+  {
+    "teamName": "Eline Express",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "d2d0c8ee-f807-4bc7-8ccc-7f17432bce5a",
+        "name": "ShaDenis_",
+        "country": "France",
+        "role": "Captain"
+      },
+      {
+        "accountId": "033d17a6-2a6e-457a-9e44-6d1fb9d11ba1",
+        "name": "iFreezeR_",
+        "country": "France",
+        "role": "Starter"
+      }
+    ],
+    "seed": 20,
+    "qualified": false
+  },
+  {
+    "teamName": "eLine Red",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "fca45078-6ba6-4fd4-bcb6-329a72cbca05",
+        "name": "Speedself",
+        "country": "France",
+        "role": "Captain"
+      },
+      {
+        "accountId": "69fb2f8e-2abf-4adb-90d9-f3f51311ce69",
+        "name": "Dam_Pouleto",
+        "country": "France",
+        "role": "Starter"
+      }
+    ],
+    "seed": 19,
+    "qualified": false
+  },
+  {
+    "teamName": "eSports Cologne",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "284b1200-9abe-4d21-996c-709ff40728f7",
+        "name": "LeWi_100",
+        "country": "Germany",
+        "role": "Captain"
+      },
+      {
+        "accountId": "16c10a69-90de-4eb2-b864-827bfd862e8c",
+        "name": "Inspector.",
+        "country": "United Kingdom",
+        "role": "Starter"
+      }
+    ],
+    "seed": 30,
+    "qualified": false
+  },
+  {
+    "teamName": "F11",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "df3fcb0e-e187-4634-b205-c56e4f52a20b",
+        "name": "Huba.Bibi",
+        "country": "Türkiye",
+        "role": "Substitute"
+      },
+      {
+        "accountId": "0da0a251-20e8-4219-86eb-7d9c52847779",
+        "name": "Cemkoo",
+        "country": "Türkiye",
+        "role": "Starter"
+      },
+      {
+        "accountId": "9f0dae68-3ae7-4396-bb97-44822c302b7c",
+        "name": "HusoTM",
+        "country": "Türkiye",
+        "role": "Captain"
+      }
+    ],
+    "qualified": true,
+    "seed": 0
+  },
+  {
+    "teamName": "groovegang",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "0018affa-56ab-4c8b-bdf5-ac012300de58",
+        "name": "brunohrz",
+        "country": "Germany",
+        "role": "Captain"
+      },
+      {
+        "accountId": "ed779412-fa47-4e36-a206-f20fd296e2f0",
+        "name": "KnetaugeTM",
+        "country": "Germany",
+        "role": "Starter"
+      }
+    ],
+    "seed": 5,
+    "qualified": false
+  },
+  {
+    "teamName": "Habeqeq",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "63fb16e6-5f3e-4c17-ad81-e1a607969a6e",
+        "name": "Sebeqeq_TM",
+        "country": "Poland",
+        "role": "Starter"
+      },
+      {
+        "accountId": "85c745ee-d3b4-46d1-bd21-3566b5e9f3f6",
+        "name": "Habe..",
+        "country": "Germany",
+        "role": "Captain"
+      },
+      {
+        "accountId": "84505c99-31f7-461e-8e53-9214fe0a68f0",
+        "name": "fredbuh_tm",
+        "country": "Paraguay",
+        "role": "Substitute"
+      }
+    ],
+    "seed": 13,
+    "qualified": false
+  },
+  {
+    "teamName": "Kubki",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "d5a023dd-ea59-40ef-9401-7b78deb4281c",
+        "name": "zelibumba",
+        "country": "Russia",
+        "role": "Starter"
+      },
+      {
+        "accountId": "5f6148ac-8857-466c-87e5-0817c93635c1",
+        "name": "Bald_tm",
+        "country": "Russia",
+        "role": "Captain"
+      },
+      {
+        "accountId": "6aecec3f-ac55-4f50-b922-948403403f4c",
+        "name": "swoppik",
+        "country": "Russia",
+        "role": "Substitute"
+      }
+    ],
+    "seed": 12,
+    "qualified": false
+  },
+  {
+    "teamName": "Loading Pink",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "e2a4741c-5ad2-469b-ae38-1de0938957f6",
+        "name": "AckSterTM",
+        "country": "France",
+        "role": "Substitute"
+      },
+      {
+        "accountId": "314c3723-7b2e-4015-a892-ddb0b8af0b61",
+        "name": "iStOrm.",
+        "country": "France",
+        "role": "Captain"
+      },
+      {
+        "accountId": "e3b64bca-d08f-41c6-92c8-abd9c1fc0b3b",
+        "name": "tintin-81",
+        "country": "France",
+        "role": "Starter"
+      }
+    ],
+    "seed": 15,
+    "qualified": false
+  },
+  {
+    "teamName": "Looks Like Damp",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "01981816-c06e-4d88-8682-bf24610df643",
+        "name": "MattT_tm",
+        "country": "United Kingdom",
+        "role": "Captain"
+      },
+      {
+        "accountId": "23346f43-788f-48a5-b4f4-1efb085efcc7",
+        "name": "Eggy-.-",
+        "country": "United Kingdom",
+        "role": "Starter"
+      }
+    ],
+    "seed": 10,
+    "qualified": false
+  },
+  {
+    "teamName": "Nd60",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "0f96d0ae-6afc-4d07-ae5d-070e9ece80fe",
+        "name": "PinkXaciD",
+        "country": "Japan",
+        "role": "Captain"
+      },
+      {
+        "accountId": "2eced24b-52b8-427a-9ba7-daf3564eb4e4",
+        "name": "auwroom",
+        "country": "Germany",
+        "role": "Starter"
+      }
+    ],
+    "seed": 21,
+    "qualified": false
+  },
+  {
+    "teamName": "No Idea",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "788d6532-0871-4f6d-b8be-21e04d81b256",
+        "name": "rozuu..",
+        "country": "Germany",
+        "role": "Captain"
+      },
+      {
+        "accountId": "47d0be8b-33db-4ca5-af50-3ac62c42a72f",
+        "name": "Suudo_W",
+        "country": "Estonia",
+        "role": "Starter"
+      }
+    ],
+    "seed": 14,
+    "qualified": false
+  },
+  {
+    "teamName": "Nyxar Competitive",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "8a252cc5-3b0c-4cdd-9194-ec13a0da5931",
+        "name": "Hugo._-.",
+        "country": "France",
+        "role": "Captain"
+      },
+      {
+        "accountId": "64d0f2c1-7b3e-43ee-88c4-caadbdd2a8bd",
+        "name": "LukaRrRrRiiOoOo",
+        "country": "France",
+        "role": "Starter"
+      }
+    ],
+    "qualified": true,
+    "seed": 0
+  },
+  {
+    "teamName": "Onyx Alpine",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "3e55aef0-5338-4e0e-ad20-12ab821252a6",
+        "name": "OxiD._.",
+        "country": "Germany",
+        "role": "Starter"
+      },
+      {
+        "accountId": "134364d8-7e33-41ed-a727-25a571ae6509",
+        "name": "Nicoo-.",
+        "country": "Austria",
+        "role": "Captain"
+      }
+    ],
+    "qualified": true,
+    "seed": 0
+  },
+  {
+    "teamName": "Overdrive Staff",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "392c689c-e54f-41c9-9e26-7e68bc41633c",
+        "name": "pecuniaadest",
+        "country": "Germany",
+        "role": "Captain"
+      },
+      {
+        "accountId": "b03be75d-c728-4032-af22-e7f8f7e2935a",
+        "name": "cherry2_0",
+        "country": "Belgium",
+        "role": "Starter"
+      }
+    ],
+    "seed": 24,
+    "qualified": false
+  },
+  {
+    "teamName": "PiemontTM",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "5d6b7cb7-a8e6-49a1-a592-a9d594d68b32",
+        "name": "tekekaki",
+        "country": "Italy",
+        "role": "Captain"
+      },
+      {
+        "accountId": "e4415d54-bd08-4304-810a-f5b3fd0c7315",
+        "name": "TommiPotter",
+        "country": "Italy",
+        "role": "Starter"
+      }
+    ],
+    "seed": 8,
+    "qualified": false
+  },
+  {
+    "teamName": "Pizza Hut Boys",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "7b877944-8295-4ab8-aa8c-7df46ff7cac2",
+        "name": "ScepticHamster",
+        "country": "Germany",
+        "role": "Captain"
+      },
+      {
+        "accountId": "2bb847a1-23f3-4dfb-85cf-b070a853c74b",
+        "name": "Zazurin",
+        "country": "Germany",
+        "role": "Starter"
+      }
+    ],
+    "seed": 29,
+    "qualified": false
+  },
+  {
+    "teamName": "Requiem",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "d9f06d37-3300-4468-97b2-5de8404e0e92",
+        "name": "SF-lnko",
+        "country": "Spain",
+        "role": "Captain"
+      },
+      {
+        "accountId": "d83627a4-2c7c-4be9-969c-1ab41f2f79fa",
+        "name": "Kurisu-tina_",
+        "country": "Italy",
+        "role": "Starter"
+      }
+    ],
+    "seed": 7,
+    "qualified": false
+  },
+  {
+    "teamName": "Retirement Home",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "72e51fa6-3d98-45fd-93fa-7bb681625476",
+        "name": "Dantski",
+        "country": "United Kingdom",
+        "role": "Substitute"
+      },
+      {
+        "accountId": "c35263a0-abcb-468a-83b0-a95297e041d9",
+        "name": "Idoless.",
+        "country": "United Kingdom",
+        "role": "Captain"
+      },
+      {
+        "accountId": "0cae63ae-62d5-4b46-ad31-105f394aa66e",
+        "name": "ComradeLouis",
+        "country": "United Kingdom",
+        "role": "Starter"
+      },
+      {
+        "accountId": "dbf2be5c-0328-4541-9431-55ad53280410",
+        "name": "Seanywolf",
+        "country": "United Kingdom",
+        "role": "Substitute"
+      }
+    ],
+    "seed": 11,
+    "qualified": false
+  },
+  {
+    "teamName": "Route 33",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "8a41da0d-8f9d-4273-beea-1bfd04438852",
+        "name": "Itz.Ryan",
+        "country": "United Kingdom",
+        "role": "Starter"
+      },
+      {
+        "accountId": "e77e6845-42ff-472b-b59e-81868fd3e206",
+        "name": "Lynxie...",
+        "country": "United Kingdom",
+        "role": "Substitute"
+      },
+      {
+        "accountId": "ee763e0b-90a4-4707-825a-a0c62b308726",
+        "name": "LordQuacked",
+        "country": "United Kingdom",
+        "role": "Captain"
+      }
+    ],
+    "qualified": true,
+    "seed": 0
+  },
+  {
+    "teamName": "RSI",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "48595ec7-071b-41c4-9e82-fb86ff064f02",
+        "name": "Tailsdk",
+        "country": "Denmark",
+        "role": "Captain"
+      },
+      {
+        "accountId": "78b6fa2d-40bc-4c92-8ee1-1634826b29d3",
+        "name": "UnluckyCroco",
+        "country": "Netherlands",
+        "role": "Starter"
+      },
+      {
+        "accountId": "cb091bbd-d7a3-4b23-b9e8-5d7a95666037",
+        "name": "Hydria_",
+        "country": "United Kingdom",
+        "role": "Substitute"
+      }
+    ],
+    "seed": 16,
+    "qualified": false
+  },
+  {
+    "teamName": "Sidi Bou Speed",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "081d0135-5b94-4528-9790-a8cda55391a7",
+        "name": "Youramon",
+        "country": "Switzerland",
+        "role": "Starter"
+      },
+      {
+        "accountId": "51ad5fe3-ccad-4fee-8810-b7e6e2df5a3e",
+        "name": "Misty606",
+        "country": "Tunisia",
+        "role": "Captain"
+      }
+    ],
+    "seed": 27,
+    "qualified": false
+  },
+  {
+    "teamName": "Silnce 68",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "75a73a0c-ada7-4152-8ac3-c82a0eeaf1cc",
+        "name": "chamow",
+        "country": "France",
+        "role": "Captain"
+      },
+      {
+        "accountId": "34c6cbff-c169-4f75-9998-2c73b8ee3673",
+        "name": "NablaTM",
+        "country": "France",
+        "role": "Starter"
+      }
+    ],
+    "seed": 33,
+    "qualified": false
+  },
+  {
+    "teamName": "Skill Issue",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "150d0637-7899-4644-b646-29dc11f468eb",
+        "name": "mrardaa",
+        "country": "Türkiye",
+        "role": "Starter"
+      },
+      {
+        "accountId": "f0a02fd5-8b6a-4260-98f4-6b2d22508823",
+        "name": "Strip-",
+        "country": "Türkiye",
+        "role": "Captain"
+      },
+      {
+        "accountId": "cbd70092-6bc8-4195-9dd1-a0d534a497e5",
+        "name": "TunaFish-",
+        "country": "Türkiye",
+        "role": "Substitute"
+      }
+    ],
+    "seed": 17,
+    "qualified": false
+  },
+  {
+    "teamName": "So visto",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "0def209a-944b-40ac-8dc8-989af08c8ef4",
+        "name": "PauLL__",
+        "country": "Portugal",
+        "role": "Captain"
+      },
+      {
+        "accountId": "2fe54a48-a3b1-4d8a-a6f1-e90d6df1aa6a",
+        "name": "Pika.2s",
+        "country": "Portugal",
+        "role": "Starter"
+      },
+      {
+        "accountId": "d9f37124-b8ea-40d1-a9a0-a2072f2ea01d",
+        "name": "yekcosdo",
+        "country": "Portugal",
+        "role": "Substitute"
+      }
+    ],
+    "seed": 26,
+    "qualified": false
+  },
+  {
+    "teamName": "Veni Vidi Vici",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "7b3c2e14-6390-4269-a9c4-f3229d37dec4",
+        "name": "Demotivator13",
+        "country": "Poland",
+        "role": "Captain"
+      },
+      {
+        "accountId": "b90e91eb-bd87-41fd-8c69-6560dbeedd2e",
+        "name": "Magorian0212",
+        "country": "Poland",
+        "role": "Starter"
+      }
+    ],
+    "seed": 3,
+    "qualified": false
+  },
+  {
+    "teamName": "WINGS",
+    "region": "EMEA",
+    "players": [
+      {
+        "accountId": "85374a38-a728-49bd-8038-0c3370122759",
+        "name": "Dayvaz",
+        "country": "Sweden",
+        "role": "Captain"
+      },
+      {
+        "accountId": "973fac0f-50ee-4758-89ce-7331a6ff01b3",
+        "name": "IewdLoli",
+        "country": "Sweden",
+        "role": "Substitute"
+      },
+      {
+        "accountId": "d08c41c8-5c3f-466c-95e6-5c0941432634",
+        "name": "snaj.",
+        "country": "Sweden",
+        "role": "Starter"
+      }
+    ],
+    "seed": 32,
+    "qualified": false
+  }
+]

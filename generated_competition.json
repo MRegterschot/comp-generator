@@ -1,0 +1,2811 @@
+{
+  "clubId": 129512,
+  "name": "OverDrive Test",
+  "description": "",
+  "rulesUrl": null,
+  "startDate": "",
+  "maxPlayers": 10000,
+  "allowedZone": "",
+  "participantType": "TEAM",
+  "rounds": [
+    {
+      "name": "UB Round 1",
+      "position": 0,
+      "startDate": "2027-04-12T06:00:00.000Z",
+      "endDate": "2027-04-12T06:30:00.000Z",
+      "nbMatches": 32,
+      "qualifier": null,
+      "leaderboardType": "BRACKET",
+      "config": {
+        "name": "UB Round 1",
+        "maxPlayers": 32,
+        "maxSpectators": 32,
+        "password": "",
+        "plugin": "",
+        "script": "TrackMania/TM_TMWT2025_Online.Script.txt",
+        "maps": [
+          "RBo6sioWNO6ISSSqxrWYwyTyMJg",
+          "BtYymvmqtzeD6rr8YU5PIwyH6oa",
+          "ojMNOzxBR2kqhH3T5z3ZqtGca98",
+          "wAYNjx6rDiUTiYjDGtDliEsNlR6",
+          "0aI70GQW4729dPvPp_2oEJa4xxg"
+        ],
+        "pluginSettings": {
+          "S_AdImageUrls": "",
+          "S_AutoStartDelay": 600,
+          "S_AutoStartMode": "delay",
+          "S_EnableReadyManager": true,
+          "S_MessageTimer": "",
+          "S_PickBanOrder": "b:0,b:1,p:0,p:1,p:r",
+          "S_PickBanStartAuto": true,
+          "S_ReadyStartRatio": 1,
+          "S_UseAutoReady": true,
+          "S_ReadyMinimumTeamSize": 2,
+          "S_PickBanUseGamepadVersion": true
+        },
+        "scriptSettings": {
+          "S_DecoImageUrl_WhoAmIUrl": "/api/club/129512",
+          "S_MatchPointsLimit": 2,
+          "S_FinishTimeout": 15,
+          "S_WarmUpNb": 1,
+          "S_WarmUpDuration": 60,
+          "S_MapPointsLimit": 10,
+          "S_MatchInfo": "OverDrive APAC OQ 4 - UB Round 1",
+          "S_TeamsUrl": "https://pastebin.com/raw/tzWXFaqc",
+          "S_PickAndBan_Enable": true,
+          "S_isMatchmaking": true,
+          "S_LoadingScreenImageUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_IntroBackgroundUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_Sign16x9DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_PickAndBan_Style": "{ \"Background\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Pick_ban_BG.dds\", \"TopLeftLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"TopRightLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"BottomLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\" }",
+          "S_HeaderLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/HeaderLogo.dds",
+          "S_IntroLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds",
+          "S_Sign64x10DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Sign64x10.dds"
+        }
+      },
+      "teamLeaderboardType": "TEAM_SCORE"
+    },
+    {
+      "name": "UB Round 2 / LB Round 1",
+      "position": 1,
+      "startDate": "2027-04-12T06:40:00.000Z",
+      "endDate": "2027-04-12T07:10:00.000Z",
+      "nbMatches": 32,
+      "qualifier": null,
+      "leaderboardType": "BRACKET",
+      "config": {
+        "name": "UB Round 2 / LB Round 1",
+        "maxPlayers": 32,
+        "maxSpectators": 32,
+        "password": "",
+        "plugin": "",
+        "script": "TrackMania/TM_TMWT2025_Online.Script.txt",
+        "maps": [
+          "RBo6sioWNO6ISSSqxrWYwyTyMJg",
+          "BtYymvmqtzeD6rr8YU5PIwyH6oa",
+          "ojMNOzxBR2kqhH3T5z3ZqtGca98",
+          "wAYNjx6rDiUTiYjDGtDliEsNlR6",
+          "0aI70GQW4729dPvPp_2oEJa4xxg"
+        ],
+        "pluginSettings": {
+          "S_AdImageUrls": "",
+          "S_AutoStartDelay": 600,
+          "S_AutoStartMode": "delay",
+          "S_EnableReadyManager": true,
+          "S_MessageTimer": "",
+          "S_PickBanOrder": "b:0,b:1,p:0,p:1,p:r",
+          "S_PickBanStartAuto": true,
+          "S_ReadyStartRatio": 1,
+          "S_UseAutoReady": true,
+          "S_ReadyMinimumTeamSize": 2,
+          "S_PickBanUseGamepadVersion": true
+        },
+        "scriptSettings": {
+          "S_DecoImageUrl_WhoAmIUrl": "/api/club/129512",
+          "S_MatchPointsLimit": 2,
+          "S_FinishTimeout": 15,
+          "S_WarmUpNb": 1,
+          "S_WarmUpDuration": 60,
+          "S_MapPointsLimit": 10,
+          "S_MatchInfo": "OverDrive APAC OQ 4 - UB Round 2 / LB Round 1",
+          "S_TeamsUrl": "https://pastebin.com/raw/tzWXFaqc",
+          "S_PickAndBan_Enable": true,
+          "S_isMatchmaking": true,
+          "S_LoadingScreenImageUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_IntroBackgroundUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_Sign16x9DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_PickAndBan_Style": "{ \"Background\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Pick_ban_BG.dds\", \"TopLeftLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"TopRightLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"BottomLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\" }",
+          "S_HeaderLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/HeaderLogo.dds",
+          "S_IntroLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds",
+          "S_Sign64x10DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Sign64x10.dds"
+        }
+      },
+      "teamLeaderboardType": "TEAM_SCORE"
+    },
+    {
+      "name": "LB Round 2",
+      "position": 2,
+      "startDate": "2027-04-12T07:20:00.000Z",
+      "endDate": "2027-04-12T07:50:00.000Z",
+      "nbMatches": 16,
+      "qualifier": null,
+      "leaderboardType": "BRACKET",
+      "config": {
+        "name": "LB Round 2",
+        "maxPlayers": 32,
+        "maxSpectators": 32,
+        "password": "",
+        "plugin": "",
+        "script": "TrackMania/TM_TMWT2025_Online.Script.txt",
+        "maps": [
+          "RBo6sioWNO6ISSSqxrWYwyTyMJg",
+          "BtYymvmqtzeD6rr8YU5PIwyH6oa",
+          "ojMNOzxBR2kqhH3T5z3ZqtGca98",
+          "wAYNjx6rDiUTiYjDGtDliEsNlR6",
+          "0aI70GQW4729dPvPp_2oEJa4xxg"
+        ],
+        "pluginSettings": {
+          "S_AdImageUrls": "",
+          "S_AutoStartDelay": 600,
+          "S_AutoStartMode": "delay",
+          "S_EnableReadyManager": true,
+          "S_MessageTimer": "",
+          "S_PickBanOrder": "b:0,b:1,p:0,p:1,p:r",
+          "S_PickBanStartAuto": true,
+          "S_ReadyStartRatio": 1,
+          "S_UseAutoReady": true,
+          "S_ReadyMinimumTeamSize": 2,
+          "S_PickBanUseGamepadVersion": true
+        },
+        "scriptSettings": {
+          "S_DecoImageUrl_WhoAmIUrl": "/api/club/129512",
+          "S_MatchPointsLimit": 2,
+          "S_FinishTimeout": 15,
+          "S_WarmUpNb": 1,
+          "S_WarmUpDuration": 60,
+          "S_MapPointsLimit": 10,
+          "S_MatchInfo": "OverDrive APAC OQ 4 - LB Round 2",
+          "S_TeamsUrl": "https://pastebin.com/raw/tzWXFaqc",
+          "S_PickAndBan_Enable": true,
+          "S_isMatchmaking": true,
+          "S_LoadingScreenImageUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_IntroBackgroundUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_Sign16x9DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_PickAndBan_Style": "{ \"Background\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Pick_ban_BG.dds\", \"TopLeftLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"TopRightLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"BottomLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\" }",
+          "S_HeaderLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/HeaderLogo.dds",
+          "S_IntroLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds",
+          "S_Sign64x10DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Sign64x10.dds"
+        }
+      },
+      "teamLeaderboardType": "TEAM_SCORE"
+    },
+    {
+      "name": "UB Round 3 / LB Round 3",
+      "position": 3,
+      "startDate": "2027-04-12T08:00:00.000Z",
+      "endDate": "2027-04-12T08:30:00.000Z",
+      "nbMatches": 16,
+      "qualifier": null,
+      "leaderboardType": "BRACKET",
+      "config": {
+        "name": "UB Round 3 / LB Round 3",
+        "maxPlayers": 32,
+        "maxSpectators": 32,
+        "password": "",
+        "plugin": "",
+        "script": "TrackMania/TM_TMWT2025_Online.Script.txt",
+        "maps": [
+          "RBo6sioWNO6ISSSqxrWYwyTyMJg",
+          "BtYymvmqtzeD6rr8YU5PIwyH6oa",
+          "ojMNOzxBR2kqhH3T5z3ZqtGca98",
+          "wAYNjx6rDiUTiYjDGtDliEsNlR6",
+          "0aI70GQW4729dPvPp_2oEJa4xxg"
+        ],
+        "pluginSettings": {
+          "S_AdImageUrls": "",
+          "S_AutoStartDelay": 600,
+          "S_AutoStartMode": "delay",
+          "S_EnableReadyManager": true,
+          "S_MessageTimer": "",
+          "S_PickBanOrder": "b:0,b:1,p:0,p:1,p:r",
+          "S_PickBanStartAuto": true,
+          "S_ReadyStartRatio": 1,
+          "S_UseAutoReady": true,
+          "S_ReadyMinimumTeamSize": 2,
+          "S_PickBanUseGamepadVersion": true
+        },
+        "scriptSettings": {
+          "S_DecoImageUrl_WhoAmIUrl": "/api/club/129512",
+          "S_MatchPointsLimit": 2,
+          "S_FinishTimeout": 15,
+          "S_WarmUpNb": 1,
+          "S_WarmUpDuration": 60,
+          "S_MapPointsLimit": 10,
+          "S_MatchInfo": "OverDrive APAC OQ 4 - UB Round 3 / LB Round 3",
+          "S_TeamsUrl": "https://pastebin.com/raw/tzWXFaqc",
+          "S_PickAndBan_Enable": true,
+          "S_isMatchmaking": true,
+          "S_LoadingScreenImageUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_IntroBackgroundUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_Sign16x9DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_PickAndBan_Style": "{ \"Background\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Pick_ban_BG.dds\", \"TopLeftLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"TopRightLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"BottomLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\" }",
+          "S_HeaderLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/HeaderLogo.dds",
+          "S_IntroLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds",
+          "S_Sign64x10DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Sign64x10.dds"
+        }
+      },
+      "teamLeaderboardType": "TEAM_SCORE"
+    },
+    {
+      "name": "LB Round 4",
+      "position": 4,
+      "startDate": "2027-04-12T08:40:00.000Z",
+      "endDate": "2027-04-12T09:10:00.000Z",
+      "nbMatches": 8,
+      "qualifier": null,
+      "leaderboardType": "BRACKET",
+      "config": {
+        "name": "LB Round 4",
+        "maxPlayers": 32,
+        "maxSpectators": 32,
+        "password": "",
+        "plugin": "",
+        "script": "TrackMania/TM_TMWT2025_Online.Script.txt",
+        "maps": [
+          "RBo6sioWNO6ISSSqxrWYwyTyMJg",
+          "BtYymvmqtzeD6rr8YU5PIwyH6oa",
+          "ojMNOzxBR2kqhH3T5z3ZqtGca98",
+          "wAYNjx6rDiUTiYjDGtDliEsNlR6",
+          "0aI70GQW4729dPvPp_2oEJa4xxg"
+        ],
+        "pluginSettings": {
+          "S_AdImageUrls": "",
+          "S_AutoStartDelay": 600,
+          "S_AutoStartMode": "delay",
+          "S_EnableReadyManager": true,
+          "S_MessageTimer": "",
+          "S_PickBanOrder": "b:0,b:1,p:0,p:1,p:r",
+          "S_PickBanStartAuto": true,
+          "S_ReadyStartRatio": 1,
+          "S_UseAutoReady": true,
+          "S_ReadyMinimumTeamSize": 2,
+          "S_PickBanUseGamepadVersion": true
+        },
+        "scriptSettings": {
+          "S_DecoImageUrl_WhoAmIUrl": "/api/club/129512",
+          "S_MatchPointsLimit": 2,
+          "S_FinishTimeout": 15,
+          "S_WarmUpNb": 1,
+          "S_WarmUpDuration": 60,
+          "S_MapPointsLimit": 10,
+          "S_MatchInfo": "OverDrive APAC OQ 4 - LB Round 4",
+          "S_TeamsUrl": "https://pastebin.com/raw/tzWXFaqc",
+          "S_PickAndBan_Enable": true,
+          "S_isMatchmaking": true,
+          "S_LoadingScreenImageUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_IntroBackgroundUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_Sign16x9DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_PickAndBan_Style": "{ \"Background\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Pick_ban_BG.dds\", \"TopLeftLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"TopRightLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"BottomLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\" }",
+          "S_HeaderLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/HeaderLogo.dds",
+          "S_IntroLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds",
+          "S_Sign64x10DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Sign64x10.dds"
+        }
+      },
+      "teamLeaderboardType": "TEAM_SCORE"
+    },
+    {
+      "name": "UB Round 4 / LB Round 5",
+      "position": 5,
+      "startDate": "2027-04-12T09:20:00.000Z",
+      "endDate": "2027-04-12T09:50:00.000Z",
+      "nbMatches": 8,
+      "qualifier": null,
+      "leaderboardType": "BRACKET",
+      "config": {
+        "name": "UB Round 4 / LB Round 5",
+        "maxPlayers": 32,
+        "maxSpectators": 32,
+        "password": "",
+        "plugin": "",
+        "script": "TrackMania/TM_TMWT2025_Online.Script.txt",
+        "maps": [
+          "RBo6sioWNO6ISSSqxrWYwyTyMJg",
+          "BtYymvmqtzeD6rr8YU5PIwyH6oa",
+          "ojMNOzxBR2kqhH3T5z3ZqtGca98",
+          "wAYNjx6rDiUTiYjDGtDliEsNlR6",
+          "0aI70GQW4729dPvPp_2oEJa4xxg"
+        ],
+        "pluginSettings": {
+          "S_AdImageUrls": "",
+          "S_AutoStartDelay": 600,
+          "S_AutoStartMode": "delay",
+          "S_EnableReadyManager": true,
+          "S_MessageTimer": "",
+          "S_PickBanOrder": "b:0,b:1,p:0,p:1,p:r",
+          "S_PickBanStartAuto": true,
+          "S_ReadyStartRatio": 1,
+          "S_UseAutoReady": true,
+          "S_ReadyMinimumTeamSize": 2,
+          "S_PickBanUseGamepadVersion": true
+        },
+        "scriptSettings": {
+          "S_DecoImageUrl_WhoAmIUrl": "/api/club/129512",
+          "S_MatchPointsLimit": 2,
+          "S_FinishTimeout": 15,
+          "S_WarmUpNb": 1,
+          "S_WarmUpDuration": 60,
+          "S_MapPointsLimit": 10,
+          "S_MatchInfo": "OverDrive APAC OQ 4 - UB Round 4 / LB Round 5",
+          "S_TeamsUrl": "https://pastebin.com/raw/tzWXFaqc",
+          "S_PickAndBan_Enable": true,
+          "S_isMatchmaking": true,
+          "S_LoadingScreenImageUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_IntroBackgroundUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_Sign16x9DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_PickAndBan_Style": "{ \"Background\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Pick_ban_BG.dds\", \"TopLeftLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"TopRightLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"BottomLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\" }",
+          "S_HeaderLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/HeaderLogo.dds",
+          "S_IntroLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds",
+          "S_Sign64x10DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Sign64x10.dds"
+        }
+      },
+      "teamLeaderboardType": "TEAM_SCORE"
+    },
+    {
+      "name": "LB Round 6",
+      "position": 6,
+      "startDate": "2027-04-12T10:00:00.000Z",
+      "endDate": "2027-04-12T10:30:00.000Z",
+      "nbMatches": 4,
+      "qualifier": null,
+      "leaderboardType": "BRACKET",
+      "config": {
+        "name": "LB Round 6",
+        "maxPlayers": 32,
+        "maxSpectators": 32,
+        "password": "",
+        "plugin": "",
+        "script": "TrackMania/TM_TMWT2025_Online.Script.txt",
+        "maps": [
+          "RBo6sioWNO6ISSSqxrWYwyTyMJg",
+          "BtYymvmqtzeD6rr8YU5PIwyH6oa",
+          "ojMNOzxBR2kqhH3T5z3ZqtGca98",
+          "wAYNjx6rDiUTiYjDGtDliEsNlR6",
+          "0aI70GQW4729dPvPp_2oEJa4xxg"
+        ],
+        "pluginSettings": {
+          "S_AdImageUrls": "",
+          "S_AutoStartDelay": 600,
+          "S_AutoStartMode": "delay",
+          "S_EnableReadyManager": true,
+          "S_MessageTimer": "",
+          "S_PickBanOrder": "b:0,b:1,p:0,p:1,p:r",
+          "S_PickBanStartAuto": true,
+          "S_ReadyStartRatio": 1,
+          "S_UseAutoReady": true,
+          "S_ReadyMinimumTeamSize": 2,
+          "S_PickBanUseGamepadVersion": true
+        },
+        "scriptSettings": {
+          "S_DecoImageUrl_WhoAmIUrl": "/api/club/129512",
+          "S_MatchPointsLimit": 2,
+          "S_FinishTimeout": 15,
+          "S_WarmUpNb": 1,
+          "S_WarmUpDuration": 60,
+          "S_MapPointsLimit": 10,
+          "S_MatchInfo": "OverDrive APAC OQ 4 - LB Round 6",
+          "S_TeamsUrl": "https://pastebin.com/raw/tzWXFaqc",
+          "S_PickAndBan_Enable": true,
+          "S_isMatchmaking": true,
+          "S_LoadingScreenImageUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_IntroBackgroundUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_Sign16x9DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_PickAndBan_Style": "{ \"Background\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Pick_ban_BG.dds\", \"TopLeftLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"TopRightLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"BottomLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\" }",
+          "S_HeaderLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/HeaderLogo.dds",
+          "S_IntroLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds",
+          "S_Sign64x10DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Sign64x10.dds"
+        }
+      },
+      "teamLeaderboardType": "TEAM_SCORE"
+    },
+    {
+      "name": "UB Round 5 / LB Round 7",
+      "position": 7,
+      "startDate": "2027-04-12T10:40:00.000Z",
+      "endDate": "2027-04-12T11:10:00.000Z",
+      "nbMatches": 4,
+      "qualifier": null,
+      "leaderboardType": "BRACKET",
+      "config": {
+        "name": "UB Round 5 / LB Round 7",
+        "maxPlayers": 32,
+        "maxSpectators": 32,
+        "password": "",
+        "plugin": "",
+        "script": "TrackMania/TM_TMWT2025_Online.Script.txt",
+        "maps": [
+          "RBo6sioWNO6ISSSqxrWYwyTyMJg",
+          "BtYymvmqtzeD6rr8YU5PIwyH6oa",
+          "ojMNOzxBR2kqhH3T5z3ZqtGca98",
+          "wAYNjx6rDiUTiYjDGtDliEsNlR6",
+          "0aI70GQW4729dPvPp_2oEJa4xxg"
+        ],
+        "pluginSettings": {
+          "S_AdImageUrls": "",
+          "S_AutoStartDelay": 600,
+          "S_AutoStartMode": "delay",
+          "S_EnableReadyManager": true,
+          "S_MessageTimer": "",
+          "S_PickBanOrder": "b:0,b:1,p:0,p:1,p:r",
+          "S_PickBanStartAuto": true,
+          "S_ReadyStartRatio": 1,
+          "S_UseAutoReady": true,
+          "S_ReadyMinimumTeamSize": 2,
+          "S_PickBanUseGamepadVersion": true
+        },
+        "scriptSettings": {
+          "S_DecoImageUrl_WhoAmIUrl": "/api/club/129512",
+          "S_MatchPointsLimit": 2,
+          "S_FinishTimeout": 15,
+          "S_WarmUpNb": 1,
+          "S_WarmUpDuration": 60,
+          "S_MapPointsLimit": 10,
+          "S_MatchInfo": "OverDrive APAC OQ 4 - UB Round 5 / LB Round 7",
+          "S_TeamsUrl": "https://pastebin.com/raw/tzWXFaqc",
+          "S_PickAndBan_Enable": true,
+          "S_isMatchmaking": true,
+          "S_LoadingScreenImageUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_IntroBackgroundUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_Sign16x9DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_PickAndBan_Style": "{ \"Background\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Pick_ban_BG.dds\", \"TopLeftLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"TopRightLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"BottomLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\" }",
+          "S_HeaderLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/HeaderLogo.dds",
+          "S_IntroLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds",
+          "S_Sign64x10DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Sign64x10.dds"
+        }
+      },
+      "teamLeaderboardType": "TEAM_SCORE"
+    },
+    {
+      "name": "LB Round 8",
+      "position": 8,
+      "startDate": "2027-04-12T11:20:00.000Z",
+      "endDate": "2027-04-12T11:50:00.000Z",
+      "nbMatches": 2,
+      "qualifier": null,
+      "leaderboardType": "BRACKET",
+      "config": {
+        "name": "LB Round 8",
+        "maxPlayers": 32,
+        "maxSpectators": 32,
+        "password": "",
+        "plugin": "",
+        "script": "TrackMania/TM_TMWT2025_Online.Script.txt",
+        "maps": [
+          "RBo6sioWNO6ISSSqxrWYwyTyMJg",
+          "BtYymvmqtzeD6rr8YU5PIwyH6oa",
+          "ojMNOzxBR2kqhH3T5z3ZqtGca98",
+          "wAYNjx6rDiUTiYjDGtDliEsNlR6",
+          "0aI70GQW4729dPvPp_2oEJa4xxg"
+        ],
+        "pluginSettings": {
+          "S_AdImageUrls": "",
+          "S_AutoStartDelay": 600,
+          "S_AutoStartMode": "delay",
+          "S_EnableReadyManager": true,
+          "S_MessageTimer": "",
+          "S_PickBanOrder": "b:0,b:1,p:0,p:1,p:r",
+          "S_PickBanStartAuto": true,
+          "S_ReadyStartRatio": 1,
+          "S_UseAutoReady": true,
+          "S_ReadyMinimumTeamSize": 2,
+          "S_PickBanUseGamepadVersion": true
+        },
+        "scriptSettings": {
+          "S_DecoImageUrl_WhoAmIUrl": "/api/club/129512",
+          "S_MatchPointsLimit": 2,
+          "S_FinishTimeout": 15,
+          "S_WarmUpNb": 1,
+          "S_WarmUpDuration": 60,
+          "S_MapPointsLimit": 10,
+          "S_MatchInfo": "OverDrive APAC OQ 4 - LB Round 8",
+          "S_TeamsUrl": "https://pastebin.com/raw/tzWXFaqc",
+          "S_PickAndBan_Enable": true,
+          "S_isMatchmaking": true,
+          "S_LoadingScreenImageUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_IntroBackgroundUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_Sign16x9DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_PickAndBan_Style": "{ \"Background\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Pick_ban_BG.dds\", \"TopLeftLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"TopRightLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"BottomLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\" }",
+          "S_HeaderLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/HeaderLogo.dds",
+          "S_IntroLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds",
+          "S_Sign64x10DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Sign64x10.dds"
+        }
+      },
+      "teamLeaderboardType": "TEAM_SCORE"
+    },
+    {
+      "name": "UB Final / LB Final",
+      "position": 9,
+      "startDate": "2027-04-12T12:00:00.000Z",
+      "endDate": "2027-04-12T12:30:00.000Z",
+      "nbMatches": 2,
+      "qualifier": null,
+      "leaderboardType": "BRACKET",
+      "config": {
+        "name": "UB Final / LB Final",
+        "maxPlayers": 32,
+        "maxSpectators": 32,
+        "password": "",
+        "plugin": "",
+        "script": "TrackMania/TM_TMWT2025_Online.Script.txt",
+        "maps": [
+          "RBo6sioWNO6ISSSqxrWYwyTyMJg",
+          "BtYymvmqtzeD6rr8YU5PIwyH6oa",
+          "ojMNOzxBR2kqhH3T5z3ZqtGca98",
+          "wAYNjx6rDiUTiYjDGtDliEsNlR6",
+          "0aI70GQW4729dPvPp_2oEJa4xxg"
+        ],
+        "pluginSettings": {
+          "S_AdImageUrls": "",
+          "S_AutoStartDelay": 600,
+          "S_AutoStartMode": "delay",
+          "S_EnableReadyManager": true,
+          "S_MessageTimer": "",
+          "S_PickBanOrder": "b:0,b:1,p:0,p:1,p:r",
+          "S_PickBanStartAuto": true,
+          "S_ReadyStartRatio": 1,
+          "S_UseAutoReady": true,
+          "S_ReadyMinimumTeamSize": 2,
+          "S_PickBanUseGamepadVersion": true
+        },
+        "scriptSettings": {
+          "S_DecoImageUrl_WhoAmIUrl": "/api/club/129512",
+          "S_MatchPointsLimit": 2,
+          "S_FinishTimeout": 15,
+          "S_WarmUpNb": 1,
+          "S_WarmUpDuration": 60,
+          "S_MapPointsLimit": 10,
+          "S_MatchInfo": "OverDrive APAC OQ 4 - UB Final / LB Final",
+          "S_TeamsUrl": "https://pastebin.com/raw/tzWXFaqc",
+          "S_PickAndBan_Enable": true,
+          "S_isMatchmaking": true,
+          "S_LoadingScreenImageUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_IntroBackgroundUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_Sign16x9DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_PickAndBan_Style": "{ \"Background\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Pick_ban_BG.dds\", \"TopLeftLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"TopRightLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"BottomLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\" }",
+          "S_HeaderLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/HeaderLogo.dds",
+          "S_IntroLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds",
+          "S_Sign64x10DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Sign64x10.dds"
+        }
+      },
+      "teamLeaderboardType": "TEAM_SCORE"
+    },
+    {
+      "name": "Consolidation Final",
+      "position": 10,
+      "startDate": "2027-04-12T12:40:00.000Z",
+      "endDate": "2027-04-12T13:10:00.000Z",
+      "nbMatches": 1,
+      "qualifier": null,
+      "leaderboardType": "BRACKET",
+      "config": {
+        "name": "Consolidation Final",
+        "maxPlayers": 32,
+        "maxSpectators": 32,
+        "password": "",
+        "plugin": "",
+        "script": "TrackMania/TM_TMWT2025_Online.Script.txt",
+        "maps": [
+          "RBo6sioWNO6ISSSqxrWYwyTyMJg",
+          "BtYymvmqtzeD6rr8YU5PIwyH6oa",
+          "ojMNOzxBR2kqhH3T5z3ZqtGca98",
+          "wAYNjx6rDiUTiYjDGtDliEsNlR6",
+          "0aI70GQW4729dPvPp_2oEJa4xxg"
+        ],
+        "pluginSettings": {
+          "S_AdImageUrls": "",
+          "S_AutoStartDelay": 600,
+          "S_AutoStartMode": "delay",
+          "S_EnableReadyManager": true,
+          "S_MessageTimer": "",
+          "S_PickBanOrder": "b:0,b:1,p:0,p:1,p:r",
+          "S_PickBanStartAuto": true,
+          "S_ReadyStartRatio": 1,
+          "S_UseAutoReady": true,
+          "S_ReadyMinimumTeamSize": 2,
+          "S_PickBanUseGamepadVersion": true
+        },
+        "scriptSettings": {
+          "S_DecoImageUrl_WhoAmIUrl": "/api/club/129512",
+          "S_MatchPointsLimit": 2,
+          "S_FinishTimeout": 15,
+          "S_WarmUpNb": 1,
+          "S_WarmUpDuration": 60,
+          "S_MapPointsLimit": 10,
+          "S_MatchInfo": "OverDrive APAC OQ 4 - Consolidation Final",
+          "S_TeamsUrl": "https://pastebin.com/raw/tzWXFaqc",
+          "S_PickAndBan_Enable": true,
+          "S_isMatchmaking": true,
+          "S_LoadingScreenImageUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_IntroBackgroundUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_Sign16x9DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_PickAndBan_Style": "{ \"Background\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Pick_ban_BG.dds\", \"TopLeftLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"TopRightLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"BottomLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\" }",
+          "S_HeaderLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/HeaderLogo.dds",
+          "S_IntroLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds",
+          "S_Sign64x10DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Sign64x10.dds"
+        }
+      },
+      "teamLeaderboardType": "TEAM_SCORE"
+    },
+    {
+      "name": "Grand Final",
+      "position": 11,
+      "startDate": "2027-04-12T13:20:00.000Z",
+      "endDate": "2027-04-12T13:50:00.000Z",
+      "nbMatches": 1,
+      "qualifier": null,
+      "leaderboardType": "BRACKET",
+      "config": {
+        "name": "Grand Final",
+        "maxPlayers": 32,
+        "maxSpectators": 32,
+        "password": "",
+        "plugin": "",
+        "script": "TrackMania/TM_TMWT2025_Online.Script.txt",
+        "maps": [
+          "RBo6sioWNO6ISSSqxrWYwyTyMJg",
+          "BtYymvmqtzeD6rr8YU5PIwyH6oa",
+          "ojMNOzxBR2kqhH3T5z3ZqtGca98",
+          "wAYNjx6rDiUTiYjDGtDliEsNlR6",
+          "0aI70GQW4729dPvPp_2oEJa4xxg"
+        ],
+        "pluginSettings": {
+          "S_AdImageUrls": "",
+          "S_AutoStartDelay": 600,
+          "S_AutoStartMode": "delay",
+          "S_EnableReadyManager": true,
+          "S_MessageTimer": "",
+          "S_PickBanOrder": "b:0,b:1,p:0,p:1,p:r",
+          "S_PickBanStartAuto": true,
+          "S_ReadyStartRatio": 1,
+          "S_UseAutoReady": true,
+          "S_ReadyMinimumTeamSize": 2,
+          "S_PickBanUseGamepadVersion": true
+        },
+        "scriptSettings": {
+          "S_DecoImageUrl_WhoAmIUrl": "/api/club/129512",
+          "S_MatchPointsLimit": 2,
+          "S_FinishTimeout": 15,
+          "S_WarmUpNb": 1,
+          "S_WarmUpDuration": 60,
+          "S_MapPointsLimit": 10,
+          "S_MatchInfo": "OverDrive APAC OQ 4 - Grand Final",
+          "S_TeamsUrl": "https://pastebin.com/raw/tzWXFaqc",
+          "S_PickAndBan_Enable": true,
+          "S_isMatchmaking": true,
+          "S_LoadingScreenImageUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_IntroBackgroundUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_Sign16x9DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+          "S_PickAndBan_Style": "{ \"Background\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Pick_ban_BG.dds\", \"TopLeftLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"TopRightLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"BottomLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\" }",
+          "S_HeaderLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/HeaderLogo.dds",
+          "S_IntroLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds",
+          "S_Sign64x10DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Sign64x10.dds"
+        }
+      },
+      "teamLeaderboardType": "TEAM_SCORE"
+    }
+  ],
+  "spotStructure": {
+    "version": 1,
+    "rounds": [
+      {
+        "name": "UB Round 1",
+        "matchGeneratorType": "spot_filler",
+        "matchGeneratorData": {
+          "matches": [
+            {
+              "spots": [
+                {
+                  "seed": 1,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 64,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 2,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 63,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 3,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 62,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 4,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 61,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 5,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 60,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 6,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 59,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 7,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 58,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 8,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 57,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 9,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 56,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 10,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 55,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 11,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 54,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 12,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 53,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 13,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 52,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 14,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 51,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 15,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 50,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 16,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 49,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 17,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 48,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 18,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 47,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 19,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 46,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 20,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 45,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 21,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 44,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 22,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 43,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 23,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 42,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 24,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 41,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 25,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 40,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 26,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 39,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 27,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 38,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 28,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 37,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 29,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 36,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 30,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 35,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 31,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 34,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "seed": 32,
+                  "spotType": "competition_team"
+                },
+                {
+                  "seed": 33,
+                  "spotType": "competition_team"
+                }
+              ],
+              "settings": []
+            }
+          ]
+        }
+      },
+      {
+        "name": "UB Round 2 / LB Round 1",
+        "matchGeneratorType": "spot_filler",
+        "matchGeneratorData": {
+          "matches": [
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 0,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 1,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 2,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 3,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 4,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 5,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 6,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 7,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 8,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 9,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 10,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 11,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 12,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 13,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 14,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 15,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 16,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 17,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 18,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 19,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 20,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 21,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 22,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 23,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 24,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 25,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 26,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 27,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 28,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 29,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 30,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 31,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 0,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 1,
+                  "rank": 2
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 2,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 3,
+                  "rank": 2
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 4,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 5,
+                  "rank": 2
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 6,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 7,
+                  "rank": 2
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 8,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 9,
+                  "rank": 2
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 10,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 11,
+                  "rank": 2
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 12,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 13,
+                  "rank": 2
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 14,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 15,
+                  "rank": 2
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 16,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 17,
+                  "rank": 2
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 18,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 19,
+                  "rank": 2
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 20,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 21,
+                  "rank": 2
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 22,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 23,
+                  "rank": 2
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 24,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 25,
+                  "rank": 2
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 26,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 27,
+                  "rank": 2
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 28,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 29,
+                  "rank": 2
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 30,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 0,
+                  "matchPosition": 31,
+                  "rank": 2
+                }
+              ],
+              "settings": []
+            }
+          ]
+        }
+      },
+      {
+        "name": "LB Round 2",
+        "matchGeneratorType": "spot_filler",
+        "matchGeneratorData": {
+          "matches": [
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 15,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 16,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 14,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 17,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 13,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 18,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 12,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 19,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 11,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 20,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 10,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 21,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 9,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 22,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 8,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 23,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 7,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 24,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 6,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 25,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 5,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 26,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 4,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 27,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 3,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 28,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 2,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 29,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 1,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 30,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 0,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 31,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            }
+          ]
+        }
+      },
+      {
+        "name": "UB Round 3 / LB Round 3",
+        "matchGeneratorType": "spot_filler",
+        "matchGeneratorData": {
+          "matches": [
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 0,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 1,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 2,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 3,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 4,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 5,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 6,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 7,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 8,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 9,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 10,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 11,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 12,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 13,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 14,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 1,
+                  "matchPosition": 15,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 2,
+                  "matchPosition": 0,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 2,
+                  "matchPosition": 1,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 2,
+                  "matchPosition": 2,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 2,
+                  "matchPosition": 3,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 2,
+                  "matchPosition": 4,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 2,
+                  "matchPosition": 5,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 2,
+                  "matchPosition": 6,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 2,
+                  "matchPosition": 7,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 2,
+                  "matchPosition": 8,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 2,
+                  "matchPosition": 9,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 2,
+                  "matchPosition": 10,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 2,
+                  "matchPosition": 11,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 2,
+                  "matchPosition": 12,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 2,
+                  "matchPosition": 13,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 2,
+                  "matchPosition": 14,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 2,
+                  "matchPosition": 15,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            }
+          ]
+        }
+      },
+      {
+        "name": "LB Round 4",
+        "matchGeneratorType": "spot_filler",
+        "matchGeneratorData": {
+          "matches": [
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 7,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 8,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 6,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 9,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 5,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 10,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 4,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 11,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 3,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 12,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 2,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 13,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 1,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 14,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 0,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 15,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            }
+          ]
+        }
+      },
+      {
+        "name": "UB Round 4 / LB Round 5",
+        "matchGeneratorType": "spot_filler",
+        "matchGeneratorData": {
+          "matches": [
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 0,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 1,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 2,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 3,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 4,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 5,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 6,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 3,
+                  "matchPosition": 7,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 4,
+                  "matchPosition": 0,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 4,
+                  "matchPosition": 1,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 4,
+                  "matchPosition": 2,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 4,
+                  "matchPosition": 3,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 4,
+                  "matchPosition": 4,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 4,
+                  "matchPosition": 5,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 4,
+                  "matchPosition": 6,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 4,
+                  "matchPosition": 7,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            }
+          ]
+        }
+      },
+      {
+        "name": "LB Round 6",
+        "matchGeneratorType": "spot_filler",
+        "matchGeneratorData": {
+          "matches": [
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 5,
+                  "matchPosition": 3,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 5,
+                  "matchPosition": 4,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 5,
+                  "matchPosition": 2,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 5,
+                  "matchPosition": 5,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 5,
+                  "matchPosition": 1,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 5,
+                  "matchPosition": 6,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 5,
+                  "matchPosition": 0,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 5,
+                  "matchPosition": 7,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            }
+          ]
+        }
+      },
+      {
+        "name": "UB Round 5 / LB Round 7",
+        "matchGeneratorType": "spot_filler",
+        "matchGeneratorData": {
+          "matches": [
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 5,
+                  "matchPosition": 0,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 5,
+                  "matchPosition": 1,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 5,
+                  "matchPosition": 2,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 5,
+                  "matchPosition": 3,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 6,
+                  "matchPosition": 0,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 6,
+                  "matchPosition": 1,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 6,
+                  "matchPosition": 2,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 6,
+                  "matchPosition": 3,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            }
+          ]
+        }
+      },
+      {
+        "name": "LB Round 8",
+        "matchGeneratorType": "spot_filler",
+        "matchGeneratorData": {
+          "matches": [
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 7,
+                  "matchPosition": 1,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 7,
+                  "matchPosition": 2,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 7,
+                  "matchPosition": 0,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 7,
+                  "matchPosition": 3,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            }
+          ]
+        }
+      },
+      {
+        "name": "UB Final / LB Final",
+        "matchGeneratorType": "spot_filler",
+        "matchGeneratorData": {
+          "matches": [
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 7,
+                  "matchPosition": 0,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 7,
+                  "matchPosition": 1,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            },
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 8,
+                  "matchPosition": 0,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 8,
+                  "matchPosition": 1,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            }
+          ]
+        }
+      },
+      {
+        "name": "Consolidation Final",
+        "matchGeneratorType": "spot_filler",
+        "matchGeneratorData": {
+          "matches": [
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 9,
+                  "matchPosition": 0,
+                  "rank": 2
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 9,
+                  "matchPosition": 1,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            }
+          ]
+        }
+      },
+      {
+        "name": "Grand Final",
+        "matchGeneratorType": "spot_filler",
+        "matchGeneratorData": {
+          "matches": [
+            {
+              "spots": [
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 9,
+                  "matchPosition": 0,
+                  "rank": 1
+                },
+                {
+                  "spotType": "team_match_participant",
+                  "roundPosition": 10,
+                  "matchPosition": 0,
+                  "rank": 1
+                }
+              ],
+              "settings": []
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

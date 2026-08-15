@@ -1,0 +1,124 @@
+{
+  "clubId": 129512,
+  "name": "OverDrive APAC OQ 4",
+  "description": "",
+  "participantType": "TEAM",
+  "bracketType": "DOUBLE_ELIMINATION",
+  "startDate": "2026-04-12 08:00",
+  "matchLength": 30,
+  "matchGap": 10,
+  "numTeams": 16,
+  "config": {
+    "script": "TrackMania/TM_TMWT2025_Online.Script.txt",
+    "maps": [
+      "RBo6sioWNO6ISSSqxrWYwyTyMJg",
+      "BtYymvmqtzeD6rr8YU5PIwyH6oa",
+      "ojMNOzxBR2kqhH3T5z3ZqtGca98",
+      "wAYNjx6rDiUTiYjDGtDliEsNlR6",
+      "0aI70GQW4729dPvPp_2oEJa4xxg"
+    ],
+    "pluginSettings": {
+      "S_AdImageUrls": "",
+      "S_AutoStartDelay": 600,
+      "S_AutoStartMode": "delay",
+      "S_EnableReadyManager": true,
+      "S_MessageTimer": "",
+      "S_PickBanOrder": "b:0,b:1,p:0,p:1,p:r",
+      "S_PickBanStartAuto": true,
+      "S_ReadyStartRatio": 1,
+      "S_UseAutoReady": true,
+      "S_ReadyMinimumTeamSize": 2,
+      "S_PickBanUseGamepadVersion": true
+    },
+    "scriptSettings": {
+      "S_DecoImageUrl_WhoAmIUrl": "/api/club/129512",
+      "S_MatchPointsLimit": 2,
+      "S_FinishTimeout": 15,
+      "S_WarmUpNb": 1,
+      "S_WarmUpDuration": 60,
+      "S_MapPointsLimit": 10,
+      "S_MatchInfo": "OverDrive APAC OQ 4 - {round}",
+      "S_TeamsUrl": "https://pastebin.com/raw/tzWXFaqc",
+      "S_PickAndBan_Enable": true,
+      "S_isMatchmaking": true,
+      "S_LoadingScreenImageUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+      "S_IntroBackgroundUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+      "S_Sign16x9DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+      "S_PickAndBan_Style": "{ \"Background\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Pick_ban_BG.dds\", \"TopLeftLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"TopRightLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"BottomLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\" }",
+      "S_HeaderLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/HeaderLogo.dds",
+      "S_IntroLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds",
+      "S_Sign64x10DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Sign64x10.dds"
+    }
+  },
+  "spectators": [
+    {
+      "accountId": "081d0135-5b94-4528-9790-a8cda55391a7"
+    },
+    {
+      "accountId": "6aecec3f-ac55-4f50-b922-948403403f4c"
+    },
+    {
+      "accountId": "2a1f7a58-4c2a-44ed-83c2-ba17ba94425b"
+    },
+    {
+      "accountId": "314c3723-7b2e-4015-a892-ddb0b8af0b61"
+    },
+    {
+      "accountId": "214f6d31-1c59-4583-b964-9be97fff9719"
+    },
+    {
+      "accountId": "cf6a70fb-5b51-4c22-863b-2b45d5960bbf"
+    },
+    {
+      "accountId": "48595ec7-071b-41c4-9e82-fb86ff064f02"
+    },
+    {
+      "accountId": "72476474-2b8e-4d83-b266-4218f609dd6e"
+    },
+    {
+      "accountId": "6cb8656b-edfe-4cf7-845a-f21d111cdb62"
+    },
+    {
+      "accountId": "2fe328ac-7e78-4118-b659-29765c52652d"
+    },
+    {
+      "accountId": "0d4fcfa8-8751-4367-82f7-d33bb0f20cfd"
+    },
+    {
+      "accountId": "7be1c275-6861-462b-b05b-ad2c9efd003b"
+    },
+    {
+      "accountId": "314c3723-7b2e-4015-a892-ddb0b8af0b61"
+    },
+    {
+      "accountId": "16217c9e-73b7-4d02-9b62-6035c355e4b3"
+    },
+    {
+      "accountId": "027623cc-7d91-4837-ae9d-06d2f2b8f721"
+    },
+    {
+      "accountId": "3b3036e1-35cd-4fe2-800e-1cf5493e0e93"
+    },
+    {
+      "accountId": "dc2c5812-6df9-4fc9-a9d8-e5b80d2bff4e"
+    },
+    {
+      "accountId": "9f0dae68-3ae7-4396-bb97-44822c302b7c"
+    },
+    {
+      "accountId": "791eec35-9582-4727-8fea-819eabf64432"
+    },
+    {
+      "accountId": "02a822c2-5c84-4ec9-b15e-f43a736ce4e0"
+    },
+    {
+      "accountId": "f7d3be3c-78ce-432e-b945-0e4018f9a750"
+    },
+    {
+      "accountId": "0d4fcfa8-8751-4367-82f7-d33bb0f20cfd"
+    },
+    {
+      "accountId": "dc2c5812-6df9-4fc9-a9d8-e5b80d2bff4e"
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "clubId": 129512,
+  "name": "ODL Div 1 Week 3",
+  "description": "",
+  "participantType": "TEAM",
+  "bracketType": "ROUNDS",
+  "startDate": "2026-04-19 12:00",
+  "matchLength": 50,
+  "matchGap": 10,
+  "config": {
+    "script": "TrackMania/TM_TMWT2025_Online.Script.txt",
+    "maps": [
+      "RBo6sioWNO6ISSSqxrWYwyTyMJg",
+      "BtYymvmqtzeD6rr8YU5PIwyH6oa",
+      "ojMNOzxBR2kqhH3T5z3ZqtGca98",
+      "wAYNjx6rDiUTiYjDGtDliEsNlR6",
+      "0aI70GQW4729dPvPp_2oEJa4xxg"
+    ],
+    "pluginSettings": {
+      "S_AdImageUrls": "",
+      "S_AutoStartDelay": 600,
+      "S_AutoStartMode": "delay",
+      "S_EnableReadyManager": false,
+      "S_MessageTimer": "",
+      "S_PickBanOrder": "p:0,p:1,p:1,p:0,p:r",
+      "S_PickBanStartAuto": false,
+      "S_ReadyStartRatio": 1,
+      "S_UseAutoReady": true,
+      "S_ReadyMinimumTeamSize": 2,
+      "S_PickBanUseGamepadVersion": true
+    },
+    "scriptSettings": {
+      "S_DecoImageUrl_WhoAmIUrl": "/api/club/129512",
+      "S_MatchPointsLimit": 3,
+      "S_FinishTimeout": 15,
+      "S_WarmUpNb": 1,
+      "S_WarmUpDuration": 60,
+      "S_MapPointsLimit": 10,
+      "S_MatchInfo": "OverDrive League Split 1 Division 1 Week 3",
+      "S_TeamsUrl": "https://pastebin.com/raw/0svR1DfQ",
+      "S_PickAndBan_Enable": true,
+      "S_isMatchmaking": true,
+      "S_LoadingScreenImageUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+      "S_IntroBackgroundUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+      "S_Sign16x9DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Loading_screen.dds",
+      "S_PickAndBan_Style": "{ \"Background\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Pick_ban_BG.dds\", \"TopLeftLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"TopRightLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\", \"BottomLogo\": \"https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds\" }",
+      "S_HeaderLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/HeaderLogo.dds",
+      "S_IntroLogoUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/IntroLogo.dds",
+      "S_Sign64x10DefaultUrl": "https://download.dashmap.live/bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1/Sign64x10.dds"
+    }
+  },
+  "rounds": [
+    {
+      "startDate": "2026-04-19 12:00",
+      "matchCount": 1
+    },
+    {
+      "startDate": "2026-04-19 13:00",
+      "matchCount": 1
+    },
+    {
+      "startDate": "2026-04-19 14:00",
+      "matchCount": 1
+    },
+    {
+      "startDate": "2026-04-19 15:00",
+      "matchCount": 1
+    },
+    {
+      "startDate": "2026-04-19 16:00",
+      "matchCount": 1
+    },
+    {
+      "startDate": "2026-04-19 17:00",
+      "matchCount": 1
+    },
+    {
+      "startDate": "2026-04-19 18:00",
+      "matchCount": 1
+    },
+    {
+      "startDate": "2026-04-19 19:00",
+      "matchCount": 1
+    },
+    {
+      "startDate": "2026-04-19 20:00",
+      "matchCount": 1
+    },
+    {
+      "startDate": "2026-04-19 21:00",
+      "matchCount": 1
+    }
+  ],
+  "teams": [
+    {
+      "teamName": "BIG",
+      "seed": 1,
+      "players": [
+        {
+          "accountId": "b05db0f8-d845-47d2-b0e5-795717038ac6"
+        },
+        {
+          "accountId": "05477e79-25fd-48c2-84c7-e1621aa46517"
+        }
+      ]
+    },
+    {
+      "teamName": "Pacb",
+      "seed": 3,
+      "players": [
+        {
+          "accountId": "2d4cba8b-3b77-45af-a635-5e4d6e61cfa2"
+        },
+        {
+          "accountId": "0c857beb-fd95-4449-a669-21fb310cacae"
+        }
+      ]
+    },
+    {
+      "teamName": "Orgless",
+      "seed": 9,
+      "players": [
+        {
+          "accountId": "f3eb3ce0-0ec3-414a-90ef-d138eb89d87c"
+        },
+        {
+          "accountId": "76e48117-ef20-4446-85a3-9883cefc7db7"
+        }
+      ]
+    },
+    {
+      "teamName": "All Gamers",
+      "seed": 2,
+      "players": [
+        {
+          "accountId": "dba55c7e-d5cd-40c0-a5e7-8e793fd295eb"
+        },
+        {
+          "accountId": "a1051c9f-2c93-42d8-ae72-2677a52cfc5b"
+        }
+      ]
+    },
+    {
+      "teamName": "GenG x Weibo",
+      "seed": 4,
+      "players": [
+        {
+          "accountId": "813a3917-8850-4393-92a0-cc442d9cc4a2"
+        },
+        {
+          "accountId": "943245e6-cc01-40ec-80f9-77bb2cbb5914"
+        }
+      ]
+    },
+    {
+      "teamName": "VP x Neon",
+      "seed": 10,
+      "players": [
+        {
+          "accountId": "7fd38b8a-3d48-4eb7-b7fe-b473fe8e6b87"
+        },
+        {
+          "accountId": "27601571-b864-465d-9a8a-020b79c7cb62"
+        }
+      ]
+    },
+    {
+      "teamName": "FUT",
+      "seed": 5,
+      "players": [
+        {
+          "accountId": "ae28ce87-8b6f-4c05-bdec-070fc4881f70"
+        },
+        {
+          "accountId": "61cf89e9-849a-49be-be26-749ae09bb8cb"
+        }
+      ]
+    },
+    {
+      "teamName": "Navi",
+      "seed": 6,
+      "players": [
+        {
+          "accountId": "fb678553-f730-442a-a035-dfc50f4a5b7b"
+        },
+        {
+          "accountId": "f8f7c280-8419-472e-9329-6436fe3d04c3"
+        }
+      ]
+    },
+    {
+      "teamName": "Team USAK",
+      "seed": 8,
+      "players": [
+        {
+          "accountId": "a4156317-9e21-43b5-a4ab-b23707431025"
+        },
+        {
+          "accountId": "f5788168-5d7d-4552-a30a-42565e1f9019"
+        }
+      ]
+    },
+    {
+      "teamName": "COOK",
+      "seed": 7,
+      "players": [
+        {
+          "accountId": "b981e0b1-2d6a-4470-9b52-c1f6b0b1d0a6"
+        },
+        {
+          "accountId": "da4642f9-6acf-43fe-88b6-b120ff1308ba"
+        }
+      ]
+    }
+  ],
+  "spectators": [
+    {
+      "accountId": "387daf87-6d15-44d1-a59f-d59eb4873516",
+      "role": "ADMIN"
+    },
+    {
+      "accountId": "392c689c-e54f-41c9-9e26-7e68bc41633c",
+      "role": "ADMIN"
+    },
+    {
+      "accountId": "bfcbe019-bc7f-4ee2-a405-a6c0ca7ee7b1",
+      "role": "ADMIN"
+    },
+    {
+      "accountId": "4c702731-5630-4108-b10c-d672f6e321ed",
+      "role": "SPECTATOR"
+    },
+    {
+      "accountId": "97b5dc28-c6b8-49b7-987c-deb071ceac99",
+      "role": "SPECTATOR"
+    },
+    {
+      "accountId": "b829ba9d-4be7-47a6-a00c-f5aa5c3e2500",
+      "role": "SPECTATOR"
+    },
+    {
+      "accountId": "7efb8fcc-b664-44ec-a3c8-02b5e377539c",
+      "role": "SPECTATOR"
+    },
+    {
+      "accountId": "b03be75d-c728-4032-af22-e7f8f7e2935a",
+      "role": "ADMIN"
+    },
+    {
+      "accountId": "b94ee3a7-c256-4bfc-a917-3329f42447aa",
+      "role": "ADMIN"
+    },
+    {
+      "accountId": "d3695f58-d2b7-4542-b91d-2136084960ce",
+      "role": "SPECTATOR"
+    },
+    {
+      "accountId": "3bb0d130-637d-46a6-9c19-87fe4bda3c52",
+      "role": "SPECTATOR"
+    }
+  ]
+}

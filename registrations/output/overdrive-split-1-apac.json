@@ -1,0 +1,256 @@
+[
+  {
+    "teamName": "PoleSitters",
+    "region": "APAC",
+    "players": [
+      {
+        "accountId": "f7d3be3c-78ce-432e-b945-0e4018f9a750",
+        "name": "Maitoo.",
+        "country": "Australia",
+        "role": "Captain"
+      },
+      {
+        "accountId": "ff93fab3-2276-4394-8db8-762127b73da4",
+        "name": "TONE._",
+        "country": "Australia",
+        "role": "Starter"
+      },
+      {
+        "accountId": "30a993bc-338d-47a9-9fa5-bdf9ca768f5d",
+        "name": "junesalad",
+        "country": "Australia",
+        "role": "Substitute"
+      },
+      {
+        "accountId": "67e05dd2-efab-47a1-8c10-115d0e600034",
+        "name": "joshstanleyy",
+        "country": "Australia",
+        "role": "Substitute"
+      }
+    ],
+    "seed": 3,
+    "qualified": false
+  },
+  {
+    "teamName": "Sapphire Architect",
+    "region": "APAC",
+    "players": [
+      {
+        "accountId": "0406b4dc-eb41-46d2-90a0-08cfd8ba8c39",
+        "name": "Chibby012",
+        "country": "Australia",
+        "role": "Captain"
+      },
+      {
+        "accountId": "ececc63d-a780-4a19-9257-9c7c07495b0c",
+        "name": "kung_fuu_man29",
+        "country": "Unknown",
+        "role": "Starter"
+      }
+    ],
+    "seed": 1,
+    "qualified": false
+  },
+  {
+    "teamName": "SKUF Gaming",
+    "region": "APAC",
+    "players": [
+      {
+        "accountId": "989671fb-a1fd-4bab-8e97-de902809d971",
+        "name": "Bimy..",
+        "country": "Europe",
+        "role": "Starter"
+      },
+      {
+        "accountId": "b558debe-0e02-451c-8ef4-1e04bb887f66",
+        "name": "NiTech91",
+        "country": "Russia",
+        "role": "Captain"
+      }
+    ],
+    "qualified": true,
+    "seed": 0
+  },
+  {
+    "teamName": "Team Abyssal",
+    "region": "APAC",
+    "players": [
+      {
+        "accountId": "02a822c2-5c84-4ec9-b15e-f43a736ce4e0",
+        "name": "CarelessCobra",
+        "country": "Australia",
+        "role": "Captain"
+      },
+      {
+        "accountId": "d7c1cf80-a9ee-4456-9261-c66acbc63d4b",
+        "name": "phettle",
+        "country": "Australia",
+        "role": "Starter"
+      }
+    ],
+    "seed": 2,
+    "qualified": false
+  },
+  {
+    "teamName": "team name",
+    "region": "APAC",
+    "players": [
+      {
+        "accountId": "80e58aa2-a79b-441a-a6e7-d6d2657589f8",
+        "name": "TurwaithionX",
+        "country": "Australia",
+        "role": "Captain"
+      },
+      {
+        "accountId": "07badf27-8d93-4fb7-a4a6-82970d2865e3",
+        "name": "Stargazer987",
+        "country": "Australia",
+        "role": "Substitute"
+      },
+      {
+        "accountId": "110c3abe-8d72-44e1-9833-6f557dd8fb81",
+        "name": "Mr.Snowdie",
+        "country": "Australia",
+        "role": "Starter"
+      }
+    ],
+    "seed": 5,
+    "qualified": false
+  },
+  {
+    "teamName": "Team Singapore",
+    "region": "APAC",
+    "players": [
+      {
+        "accountId": "398b536e-c1bf-4f6a-86bf-fef75140dbdd",
+        "name": "Kojihu333",
+        "country": "Singapore",
+        "role": "Starter"
+      },
+      {
+        "accountId": "3b3036e1-35cd-4fe2-800e-1cf5493e0e93",
+        "name": "spyder-",
+        "country": "Singapore",
+        "role": "Captain"
+      },
+      {
+        "accountId": "d44c068e-da3c-4314-bf54-c3b9d944f3be",
+        "name": "kr4ll",
+        "country": "Singapore",
+        "role": "Substitute"
+      }
+    ],
+    "qualified": true,
+    "seed": 0
+  },
+  {
+    "teamName": "TMTAS",
+    "region": "APAC",
+    "players": [
+      {
+        "accountId": "243a98a9-ff11-41e6-b09c-466a33a9655c",
+        "name": "xXStringShotXx",
+        "country": "Australia",
+        "role": "Starter"
+      },
+      {
+        "accountId": "8d828239-74f9-41cf-850c-f138ddabfff6",
+        "name": "Braxy.TM",
+        "country": "Australia",
+        "role": "Substitute"
+      },
+      {
+        "accountId": "6f7545e6-e06f-4b88-8fbc-5a42f856b5e2",
+        "name": "hollist.",
+        "country": "Australia",
+        "role": "Captain"
+      },
+      {
+        "accountId": "5dc261b3-e8d7-4ca6-a786-2426ac76b2c9",
+        "name": "MrMrDUCK",
+        "country": "Australia",
+        "role": "Substitute"
+      }
+    ],
+    "qualified": true,
+    "seed": 0
+  },
+  {
+    "teamName": "TMTAS 2",
+    "region": "APAC",
+    "players": [
+      {
+        "accountId": "2442437f-0066-422b-bc2b-5c82029611de",
+        "name": "AdHoc-",
+        "country": "Australia",
+        "role": "Captain"
+      },
+      {
+        "accountId": "70c89658-093a-40b3-bdd5-3830ffa1fae2",
+        "name": "Defengee",
+        "country": "Australia",
+        "role": "Starter"
+      },
+      {
+        "accountId": "9d8448a4-2e4d-44ef-a7e2-b7aa2eadd36e",
+        "name": "straight_trunk",
+        "country": "Australia",
+        "role": "Substitute"
+      }
+    ],
+    "seed": 4,
+    "qualified": false
+  },
+  {
+    "teamName": "TMWA Casual",
+    "region": "APAC",
+    "players": [
+      {
+        "accountId": "1ab04207-8e8a-4e65-90c3-a995ca6e3ead",
+        "name": "shark.___",
+        "country": "Australia",
+        "role": "Substitute"
+      },
+      {
+        "accountId": "deebe0d9-69fe-4ddc-8057-851cecabdeda",
+        "name": "Runna_TM",
+        "country": "Australia",
+        "role": "Captain"
+      },
+      {
+        "accountId": "70fe1bb3-1372-40ba-9aa4-e97d47052723",
+        "name": "js___",
+        "country": "Australia",
+        "role": "Starter"
+      },
+      {
+        "accountId": "96887f91-9738-4764-b815-8a1bed747b82",
+        "name": "boonie95_",
+        "country": "Australia",
+        "role": "Starter"
+      }
+    ],
+    "qualified": true,
+    "seed": 0
+  },
+  {
+    "teamName": "Trophy Farmers",
+    "region": "APAC",
+    "players": [
+      {
+        "accountId": "15abbe15-7000-42cc-bf46-e650e2107569",
+        "name": "Slinkiii_",
+        "country": "Australia",
+        "role": "Captain"
+      },
+      {
+        "accountId": "74913d60-aca4-4a68-a893-e06d83ea536c",
+        "name": "JMcQ.",
+        "country": "Australia",
+        "role": "Starter"
+      }
+    ],
+    "qualified": true,
+    "seed": 0
+  }
+]

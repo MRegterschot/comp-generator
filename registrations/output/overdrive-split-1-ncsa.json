@@ -1,0 +1,252 @@
+[
+  {
+    "teamName": "312 MPH",
+    "region": "NCSA",
+    "players": [
+      {
+        "accountId": "aa333b4d-dc30-44f1-abf9-e6c7d2147e2b",
+        "name": "gagenfli_21",
+        "country": "United States",
+        "role": "Starter"
+      },
+      {
+        "accountId": "8f97716f-0e8f-4ae7-a2c6-d6f58a354186",
+        "name": "xHunnid",
+        "country": "United States",
+        "role": "Captain"
+      },
+      {
+        "accountId": "b68c45fb-1d07-46f9-89d5-63a35d037db5",
+        "name": "Matieuu_",
+        "country": "Poland",
+        "role": "Substitute"
+      }
+    ],
+    "seed": 6,
+    "qualified": false
+  },
+  {
+    "teamName": "aardvarks",
+    "region": "NCSA",
+    "players": [
+      {
+        "accountId": "792e3b67-ef10-46e4-876d-9ceceb93462c",
+        "name": "FFrieza-_-",
+        "country": "United States",
+        "role": "Captain"
+      },
+      {
+        "accountId": "f9210878-80c5-4f88-b98e-faeef9a5c21a",
+        "name": "Bio_Arcane",
+        "country": "United States",
+        "role": "Starter"
+      }
+    ],
+    "qualified": true,
+    "seed": 0
+  },
+  {
+    "teamName": "Albert and Einstein",
+    "region": "NCSA",
+    "players": [
+      {
+        "accountId": "70d7c4d4-ff63-4579-9069-05eaf5e60399",
+        "name": "liquid.mog",
+        "country": "Croatia",
+        "role": "Starter"
+      },
+      {
+        "accountId": "2579375b-f588-4613-ae60-ff60c6c4413a",
+        "name": "Mince.AZ",
+        "country": "United States",
+        "role": "Captain"
+      }
+    ],
+    "qualified": true,
+    "seed": 0
+  },
+  {
+    "teamName": "Holy Dynasty",
+    "region": "NCSA",
+    "players": [
+      {
+        "accountId": "142f798a-da19-4ebd-96cf-6186d76ceb06",
+        "name": "Topicc.",
+        "country": "Canada",
+        "role": "Starter"
+      },
+      {
+        "accountId": "54ae1108-5822-4826-9b90-eb279caec831",
+        "name": "Berree.",
+        "country": "United States",
+        "role": "Captain"
+      }
+    ],
+    "qualified": true,
+    "seed": 0
+  },
+  {
+    "teamName": "MoeRU",
+    "region": "NCSA",
+    "players": [
+      {
+        "accountId": "d9b7e583-5640-4015-b2bb-fd837bb4202d",
+        "name": "RuszkA",
+        "country": "Chile",
+        "role": "Captain"
+      },
+      {
+        "accountId": "b5592b04-47ae-426f-bfd4-d02d4b872744",
+        "name": "Sr.Moebius",
+        "country": "Chile",
+        "role": "Starter"
+      }
+    ],
+    "seed": 5,
+    "qualified": false
+  },
+  {
+    "teamName": "Onyx X SHIFT",
+    "region": "NCSA",
+    "players": [
+      {
+        "accountId": "febeaf4d-f340-4954-9fe2-88390959ae53",
+        "name": "charles-..",
+        "country": "Colombia",
+        "role": "Starter"
+      },
+      {
+        "accountId": "dae72d20-d7d1-4908-ac8b-9ae1994cb3b4",
+        "name": "noiszia",
+        "country": "Argentina",
+        "role": "Captain"
+      }
+    ],
+    "seed": 4,
+    "qualified": false
+  },
+  {
+    "teamName": "Surge",
+    "region": "NCSA",
+    "players": [
+      {
+        "accountId": "c2e7ac07-8cae-4006-8bef-84d9485c7eaf",
+        "name": "Qez..",
+        "country": "United States",
+        "role": "Captain"
+      },
+      {
+        "accountId": "24be0670-be26-44c2-bcb6-1ee6cea55640",
+        "name": "IAmLoobs",
+        "country": "United States",
+        "role": "Starter"
+      }
+    ],
+    "seed": 1,
+    "qualified": false
+  },
+  {
+    "teamName": "Team crashgate",
+    "region": "NCSA",
+    "players": [
+      {
+        "accountId": "19e0f2ff-4892-45a2-9dbf-02d3035eedca",
+        "name": "Beexy.",
+        "country": "United States",
+        "role": "Captain"
+      },
+      {
+        "accountId": "9bb3b366-ba5c-4d51-8e56-3485e5755781",
+        "name": "celliottfan249",
+        "country": "United States",
+        "role": "Starter"
+      }
+    ],
+    "seed": 2,
+    "qualified": false
+  },
+  {
+    "teamName": "Turkey and the Cold Cuts",
+    "region": "NCSA",
+    "players": [
+      {
+        "accountId": "d9415487-450d-49f4-b20b-89839193b12a",
+        "name": "Ahriu-_-",
+        "country": "United States",
+        "role": "Substitute"
+      },
+      {
+        "accountId": "fb465ff9-d297-477e-8eff-7194995ad055",
+        "name": "Jogusaurus",
+        "country": "Canada",
+        "role": "Captain"
+      },
+      {
+        "accountId": "f423658d-bf1c-47c7-ad0f-49bcdcd4c3cb",
+        "name": "iBraxt",
+        "country": "United States",
+        "role": "Starter"
+      },
+      {
+        "accountId": "4282fb91-7261-489c-b77c-48ac8aa993b1",
+        "name": "Snaq_",
+        "country": "Canada",
+        "role": "Substitute"
+      }
+    ],
+    "qualified": true,
+    "seed": 0
+  },
+  {
+    "teamName": "UNC Racing",
+    "region": "NCSA",
+    "players": [
+      {
+        "accountId": "2700fc7b-b583-4cc7-b7dd-96a49ca6556a",
+        "name": "uy.Rook1e",
+        "country": "Uruguay",
+        "role": "Captain"
+      },
+      {
+        "accountId": "80e896a8-531c-4970-94b4-8b970c739044",
+        "name": "Baupro32",
+        "country": "Argentina",
+        "role": "Starter"
+      },
+      {
+        "accountId": "ed20f0c8-16d6-484b-bec6-2ae659f7150f",
+        "name": "JandroJones2004",
+        "country": "United States",
+        "role": "Substitute"
+      }
+    ],
+    "qualified": true,
+    "seed": 0
+  },
+  {
+    "teamName": "Who Let AIR Cook",
+    "region": "NCSA",
+    "players": [
+      {
+        "accountId": "b6903134-ac0c-40e7-a19b-a548db8691e0",
+        "name": "LimeDub",
+        "country": "United States",
+        "role": "Substitute"
+      },
+      {
+        "accountId": "791eec35-9582-4727-8fea-819eabf64432",
+        "name": "regrabmegrA",
+        "country": "United States",
+        "role": "Starter"
+      },
+      {
+        "accountId": "a2afbbba-bd79-42cd-b4ed-cf5e375441b2",
+        "name": "helix.tm",
+        "country": "United States",
+        "role": "Captain"
+      }
+    ],
+    "seed": 3,
+    "qualified": false
+  }
+]

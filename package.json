@@ -1,0 +1,23 @@
+{
+  "name": "comp-generator",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun run index.ts",
+    "generate-teams": "bun run generate-teams.ts",
+    "sync-assets": "bun run sync-assets.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "^25.5.2"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "clipboardy": "^5.3.1",
+    "csv-parser": "^3.2.0",
+    "date-fns-tz": "^3.2.0"
+  }
+}
